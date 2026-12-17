@@ -1,3 +1,11 @@
+rising-welcome (1.1.4) trixie; urgency=medium
+
+  * Licencia: el código pasa de GPL-2.0+ a GPL-3.0-or-later. Se
+    actualiza debian/copyright, se agrega el archivo LICENSE y el
+    encabezado SPDX en el script. Sin cambios de comportamiento.
+
+ -- Francisco Galaso <franciscogalaso@rising-arrow.com>  Wed, 16 Dec 2026 23:50:00 -0300
+
 rising-welcome (1.1.3) trixie; urgency=medium
 
   * Fix: mensaje de bienvenida (pantalla 1) y paso de actualización
