@@ -22,7 +22,7 @@ install:
 		[ -f "$$f" ] && install -m 644 "$$f" $(ASSETSDIR)/screenshots/ || true; \
 	done
 	install -d $(APPSDIR)
-	install -m 644 rising-welcome.desktop     $(APPSDIR)/rising-welcome.desktop
+	install -m 644 assets/rising-welcome.desktop $(APPSDIR)/rising-welcome.desktop
 	@echo "rising-welcome instalado en $(PREFIX)"
 
 uninstall:
